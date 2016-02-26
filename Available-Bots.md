@@ -1,1 +1,5 @@
 This page groups available bots executing the shared code.
+
+* ...
+
+Contact me (Twitter user: [@auino](https://twitter.com/auino)) to insert your bot in this list.
